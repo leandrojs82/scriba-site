@@ -1,0 +1,3 @@
+scriba-backup-*.json
+.env
+.env.*
