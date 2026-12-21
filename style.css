@@ -5,3 +5,7 @@
 .study-content{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.75;color:#302638;background:#f7f3ed;border:1px solid #dfd3c6;border-radius:8px;padding:18px;margin:5px 0 12px}.study-content strong{color:#432b59}
 
 .study-attachments{margin:18px 0}.study-attachments h4{color:#432b59;font-size:15px;margin:0 0 12px}.study-attachment{margin:0 0 20px}.study-attachment img{display:block;max-width:100%;height:auto;border-radius:8px;border:1px solid #dfd3c6;background:#fff}.study-attachment figcaption{font-size:13px;color:#63586b;margin-top:7px;overflow-wrap:anywhere}.study-attachment figcaption a{font-size:13px}
+
+.reading a.chapter-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;border:1px solid var(--purple);border-radius:7px;text-decoration:none;background:#fff;color:var(--purple);margin:2px 8px 8px 0}.reading a.chapter-link:hover{background:#eee7f0}.study-book{font-weight:500;text-decoration:none;color:#63586b}.card label{display:block;font-weight:700;color:var(--purple);font-size:14px}#consulta-filtro,#consulta-livro{font:inherit;color:var(--ink);background:#fff;border:1px solid #9a8c99;border-radius:7px;padding:11px 12px;min-height:44px;width:min(100%,420px)}#consulta-filtro{display:block;margin-top:8px}.consulta-actions{margin-top:8px}#consulta-filtro:focus-visible,#consulta-livro:focus-visible{outline:3px solid #987c39;outline-offset:3px}
+
+
